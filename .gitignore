@@ -1,0 +1,26 @@
+# Earth Engine Credentials
+credentials.json
+
+# GIS / GeoPackage Large Datasets
+*.gpkg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache & Metadata
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Streamlit logs/cache
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# OS Files
+.DS_Store
+Thumbs.db
